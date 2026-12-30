@@ -1,1 +1,1 @@
-# SENG429_AgenticAIProjects_2026F
+These folders contain student projects focused on Agentic AI, developed as part of the SENG429 "Enterprise Application Development Lab" course offered at the Çankaya University Department of Software Engineering during the Fall 2026 semester. All projects incorporate LLMs (local or online), RAG, and AI agents.
